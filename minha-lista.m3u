@@ -1,0 +1,153 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Band" group-title="Abertos",Band
+http://170.84.165.204/BAND_HD/index.m3u8
+#EXTINF:-1 tvg-name="TV Globo Sao Paulo" group-title="Abertos",TV Globo Sao Paulo
+http://170.84.165.204/Globo_HD/index.m3u8
+#EXTINF:-1 tvg-name="SBT Nacional" group-title="Abertos",SBT Nacional
+https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
+#EXTINF:-1 tvg-name="SBT Interior" group-title="Abertos",SBT Interior
+https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Cultura" group-title="Abertos",TV Cultura
+http://45.177.114.115/TV_CULTURA/index.m3u8
+#EXTINF:-1 tvg-name="TV Brasil" group-title="Abertos",TV Brasil
+http://45.177.114.115/TV_BRASIL/index.m3u8
+#EXTINF:-1 tvg-name="TV Gazeta" group-title="Abertos",TV Gazeta
+http://186.219.52.187/gazeta/index.m3u8
+#EXTINF:-1 tvg-name="Canal UOL" group-title="Abertos",Canal UOL
+https://video24.mais.uol.com.br/live/6146.m3u8
+#EXTINF:-1 tvg-name="Cultura Fast" group-title="Abertos",Cultura Fast
+https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8
+#EXTINF:-1 tvg-name="Canal do Boi" group-title="Abertos",Canal do Boi
+http://170.83.16.50/CANAL_DO_BOI/index.m3u8
+#EXTINF:-1 tvg-name="BandNews" group-title="Noticias",BandNews
+https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8
+#EXTINF:-1 tvg-name="CNN Brasil" group-title="Noticias",CNN Brasil
+https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8
+#EXTINF:-1 tvg-name="SBT News" group-title="Noticias",SBT News
+https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
+#EXTINF:-1 tvg-name="Times Brasil" group-title="Noticias",Times Brasil
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Senado" group-title="Noticias",TV Senado
+http://170.83.16.50/TV_SENADO/index.m3u8
+#EXTINF:-1 tvg-name="TV Justica" group-title="Noticias",TV Justica
+http://170.83.16.50/TV_JUSTICA/index.m3u8
+#EXTINF:-1 tvg-name="Band Sports" group-title="Esportes",Band Sports
+https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8
+#EXTINF:-1 tvg-name="Canal Rural" group-title="Esportes",Canal Rural
+http://170.83.49.66:8083/CANALRURALHD/index.m3u8
+#EXTINF:-1 tvg-name="Terra Viva" group-title="Esportes",Terra Viva
+http://45.177.114.115/TERRAVIVA/index.m3u8
+#EXTINF:-1 tvg-name="Canal do Criador" group-title="Esportes",Canal do Criador
+https://607d2a1a47b1f.streamlock.net/crur/smil:canaldocriador.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Cine Terror" group-title="Filmes",Cine Terror BR
+https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8
+#EXTINF:-1 tvg-name="Sony Movies" group-title="Filmes",Sony Movies
+http://45.177.114.115/SONY_MOVIES/index.m3u8
+#EXTINF:-1 tvg-name="Star Trek" group-title="Series",Star Trek
+https://jmp2.uk/plu-5f99ac4fded33000078f29ab.m3u8
+#EXTINF:-1 tvg-name="Comedy Central" group-title="Series",Comedy Central Pluto TV BR
+https://jmp2.uk/plu-5f357e91b18f0b00073583d2.m3u8
+#EXTINF:-1 tvg-name="Smithsonian Channel" group-title="Documentarios",Smithsonian Channel Pluto TV
+https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8
+#EXTINF:-1 tvg-name="Bob Esponja" group-title="Infantil",Bob Esponja Calca Quadrada
+https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8
+#EXTINF:-1 tvg-name="Turma da Monica" group-title="Infantil",Turma da Monica
+https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8
+#EXTINF:-1 tvg-name="Tooncast" group-title="Infantil",Tooncast Brasil
+http://170.83.16.50/TOONCAST/index.m3u8
+#EXTINF:-1 tvg-name="TV Ra Tim Bum" group-title="Infantil",TV Ra Tim Bum
+http://45.177.114.115/TV_RA_TIM_BUM/index.m3u8
+#EXTINF:-1 tvg-name="Cartoon Network" group-title="Infantil",Cartoon Network
+https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="Canal Futura" group-title="Educacao",Canal Futura
+http://170.83.16.50/FUTURA/index.m3u8
+#EXTINF:-1 tvg-name="SESC TV" group-title="Educacao",SESC TV
+https://slbps-ml-sambatech.akamaized.net/samba-live/2472/7424/8a00fe7cc36ac263b2c3e9324497d5ff/video/93a9920d-1b24-4c5e-a7d2-63d5489f59b5_index.m3u8
+#EXTINF:-1 tvg-name="Arte 1" group-title="Educacao",Arte 1
+http://45.177.114.115/ARTE1/index.m3u8
+#EXTINF:-1 tvg-name="Canal Gov" group-title="Educacao",Canal Gov
+http://45.177.114.115/TV_BRASIL_2/index.m3u8
+#EXTINF:-1 tvg-name="TV Aparecida" group-title="Religiosos",TV Aparecida
+http://45.177.114.115/TV_APARECIDA_HD/index.m3u8
+#EXTINF:-1 tvg-name="TV Evangelizar" group-title="Religiosos",TV Evangelizar
+http://170.83.16.50/TV_EVANGELIZAR/index.m3u8
+#EXTINF:-1 tvg-name="Tastemade Brasil" group-title="Culinaria",Tastemade Brasil
+https://jmp2.uk/plu-5fd1419a3b4f4b000773ba85.m3u8
+#EXTINF:-1 tvg-name="Trace Brazuca" group-title="Musica",Trace Brazuca HD
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8
+#EXTINF:-1 tvg-name="TikTok Radio Brasil" group-title="Musica",TikTok Radio Brasil
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992529
+#EXTINF:-1 tvg-name="Telecine Premium" group-title="Filmes",Telecine Premium
+http://45.185.15.154:9080/stream/28/index.m3u8
+#EXTINF:-1 tvg-name="Telecine Fun" group-title="Filmes",Telecine Fun
+http://45.185.15.154:9080/stream/63/index.m3u8
+#EXTINF:-1 tvg-name="Telecine Cult" group-title="Filmes",Telecine Cult
+http://45.185.15.154:9080/stream/64/index.m3u8
+#EXTINF:-1 tvg-name="Telecine Touch" group-title="Filmes",Telecine Touch
+http://45.185.15.154:9080/stream/29/index.m3u8
+#EXTINF:-1 tvg-name="TV TEM Bauru" group-title="Abertos",TV TEM Bauru
+http://wse8.player.tv.br:1935/aovivotvt/aovivotvt/playlist.m3u8
+#EXTINF:-1 tvg-name="SporTV 2" group-title="Esportes",SporTV 2
+http://195.178.110.110/sportv2/index.m3u8
+#EXTINF:-1 tvg-name="SporTV 3" group-title="Esportes",SporTV 3
+http://195.178.110.110/sportv3/index.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Cine Classicos" group-title="Filmes",Pluto TV Cine Classicos
+https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Cine Comedia Romantica" group-title="Filmes",Pluto TV Cine Comedia Romantica
+https://jmp2.uk/plu-62545ed3dab4380007582f7c.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Cine Crime" group-title="Filmes",Pluto TV Cine Crime
+https://jmp2.uk/plu-6479ff764f5ba5000878dfe2.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Cine Drama" group-title="Filmes",Pluto TV Cine Drama
+https://jmp2.uk/plu-5f1210d14ae1f80007bafb1d.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Cine Familia" group-title="Filmes",Pluto TV Cine Familia
+https://jmp2.uk/plu-5f171f032cd22e0007f17f3d.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Cine Sucessos" group-title="Filmes",Pluto TV Cine Sucessos
+https://jmp2.uk/plu-5f120e94a5714d00074576a1.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Filmes Acao" group-title="Filmes",Pluto TV Filmes Acao
+https://jmp2.uk/plu-5f120f41b7d403000783a6d6.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Filmes Aventura" group-title="Filmes",Pluto TV Filmes Aventura
+https://jmp2.uk/plu-66c79a4262e5510008ff68a5.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Filmes Nacionais" group-title="Filmes",Pluto TV Filmes Nacionais
+https://jmp2.uk/plu-5f5a545d0dbf7f0007c09408.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Ficcao Cientifica" group-title="Filmes",Pluto TV Ficcao Cientifica
+https://jmp2.uk/plu-5fa15ad6367e170007cdd098.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Bang Bang" group-title="Filmes",Pluto TV Bang Bang
+https://jmp2.uk/plu-663b9dc7cb3ea10008f1a0ce.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Terror Trash" group-title="Filmes",Pluto TV Terror Trash
+https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Netmovies" group-title="Filmes",Pluto TV Netmovies
+https://jmp2.uk/plu-663b9de4f999220008230fa8.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Series Acao" group-title="Series",Pluto TV Series Acao
+https://jmp2.uk/plu-6474ab1da51cb80008bfb5f4.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Series Comedia" group-title="Series",Pluto TV Series Comedia
+https://jmp2.uk/plu-655e5bc94261ca000810cb17.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Series Criminais" group-title="Series",Pluto TV Series Criminais
+https://jmp2.uk/plu-6474ab5cdc7a760008745008.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Series Drama" group-title="Series",Pluto TV Series Drama
+https://jmp2.uk/plu-65f060d84e01740008d7421f.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Series Sci-Fi" group-title="Series",Pluto TV Series Sci-Fi
+https://jmp2.uk/plu-63d2ba2f60bc8f0008981a0e.m3u8
+#EXTINF:-1 tvg-name="A Noite dos Mortos-Vivos (1968)" group-title="Filmes VOD",A Noite dos Mortos-Vivos (1968)
+https://archive.org/download/livingDead_4k/livingDead_4k.ia.mp4
+#EXTINF:-1 tvg-name="Nosferatu (1922)" group-title="Filmes VOD",Nosferatu (1922)
+https://archive.org/download/nosferatu-1922_202504/Nosferatu%20%281922%29.mp4
+#EXTINF:-1 tvg-name="Metropolis (1927)" group-title="Filmes VOD",Metropolis (1927)
+https://archive.org/download/double-feature-drive-in-metropolis-and-the-lost-world/Double%20Feature%20Drive-in_%20Metropolis%20and%20The%20Lost%20World.mp4
+#EXTINF:-1 tvg-name="Plan 9 do Espaco Sideral (1959)" group-title="Filmes VOD",Plan 9 do Espaco Sideral (1959)
+https://archive.org/download/plan.-9.-from.-outer.-space.-1957/Plan%209%20From%20Outer%20Space%20%281957%29/mp4/Plan.9.From.Outer.Space.1957.mp4
+#EXTINF:-1 tvg-name="O General (1926)" group-title="Filmes VOD",O General (1926)
+https://archive.org/download/the-general-1926_202505/The%20General%20%281926%29.mp4
+#EXTINF:-1 tvg-name="Carnival of Souls (1962)" group-title="Filmes VOD",Carnival of Souls (1962)
+https://archive.org/download/carnival-of-souls-1962-cult-film-horror/Carnival%20of%20Souls%20%281962%29%20Cult%20Film%20%EF%BD%9C%20Horror%2C%20Mystery%20%EF%BD%9C%20Full%20Length%20Movie.mp4
+#EXTINF:-1 tvg-name="Reefer Madness (1936)" group-title="Filmes VOD",Reefer Madness (1936)
+https://archive.org/download/ReeferMadness_479/MoviePowderPresentsReeferMadness.mp4
+#EXTINF:-1 tvg-name="Charade (1963)" group-title="Filmes VOD",Charade (1963)
+https://archive.org/download/double-feature-drive-in-charade-slightly-scarlett/Double%20Feature%20Drive-in_%20Charade%20%26%20Slightly%20Scarlett.mp4
+#EXTINF:-1 tvg-name="O Garoto (1921)" group-title="Filmes VOD",O Garoto (1921)
+https://archive.org/download/the-kid-brother_1927/the-kid-brother_1927.ia.mp4
+#EXTINF:-1 tvg-name="Sherlock Jr. (1924)" group-title="Filmes VOD",Sherlock Jr. (1924)
+https://archive.org/download/sherlock-jr_202506/Sherlock%20Jr.mp4
+#EXTINF:-1 tvg-name="A Loja dos Horrores (1960)" group-title="Filmes VOD",A Loja dos Horrores (1960)
+https://archive.org/download/the-little-shop-of-horrors-1960/The%20Little%20Shop%20of%20Horrors%20%281960%29.mp4
+#EXTINF:-1 tvg-name="SBT" group-title="Rede Canais",SBT (Rede Canais)
+https://queijoquente.click/m3u8/?url=https://d1jvs4svzaqp8n.cloudfront.net/indexMobile.m3u8
